@@ -13,3 +13,5 @@
 		* weitere Daten vom [EveryPolitician Austria Dataset](http://everypolitician.org/austria/	) importieren
 		* Export der Wikidata Items durch vorgefertigte Queries: Mitglieder Nationalrat, Politiker aus AT, etc.
 		* Source der Daten bei Import hinzufügen
+* eine Wikidata Projekt-Seite für AT und Politik anlegen: z. B. Wikidata:WikiProject Austria/Politicians
+* [Wikidata Abfragen](https://query.wikidata.org) verfassen

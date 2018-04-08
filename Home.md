@@ -1,3 +1,4 @@
+In this wiki we discuss, create and document all knowledge related to wikidata activities in Offene Wahlen Österreich. 
 
 ## Todo
 

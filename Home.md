@@ -1,5 +1,11 @@
 In this wiki we discuss, create and document all knowledge related to wikidata activities in Offene Wahlen Österreich. 
 
+[Milestones](https://github.com/OKFNat/offenewahlen-wikidata/milestones) and [Projects](https://github.com/OKFNat/offenewahlen-wikidata/projects).
+
+![Offene Wahlen](https://github.com/OKFNat/offenewahlen-at/blob/master/images/logos/ow-at.png)
+
+To find out about other related activities of Offene Wahlen AT, please visit our [website](http://offenewahlen.at/) and our [offenewahlen-at GitHub repo](https://github.com/OKFNat/offenewahlen-at).
+
 ## Todo
 
 

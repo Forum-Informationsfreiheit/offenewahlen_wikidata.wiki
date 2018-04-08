@@ -8,6 +8,7 @@ To find out about other related activities of Offene Wahlen AT, please visit our
 
 ## Todo
 
+* move get involved section into repo
 
 ## Mitmachen
 

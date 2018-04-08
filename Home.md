@@ -1,7 +1,9 @@
 
+## Todo
 
 
 ## Mitmachen
+
 * Daten manuell in Wikidata eintragen
 	* alles rund um die Nationalratswahlen 2017: Parteien, [Wahl](), KandidatInnen, Wahlsprengel,
 	* Parteizugehörigkeit hinzufügen: sollte auf jeden Fall mit EveryPolitician synchronisiert sein.
